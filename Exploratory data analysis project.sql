@@ -1,4 +1,5 @@
 -- Exploratory Data Analysis
+Select * from table
 
 SELECT *
 FROM layoffs_staging2;
